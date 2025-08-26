@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Form Validation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="form-container">
+
+        
+        <form id="myForm">
+
+            <a href="./page.html"><img src="./img/Ashmoon-logo.png" alt="ashmoon-logo" height="auto" width="50px"></a>
+            <h2>Ashmoon</h2>
+
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" placeholder="Enter Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter Your Email" required>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+                <span id="togglePassword" class="eye">👁️</span>
+            </div>
+
+
+            <button type="submit">Login</button>
+
+        </form>
+    </div>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
